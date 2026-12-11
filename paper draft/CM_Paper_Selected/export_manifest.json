@@ -1,0 +1,3036 @@
+{
+  "figures": 144,
+  "formats": [
+    "png"
+  ],
+  "dpi": 600,
+  "annotation": "percent",
+  "normalization": "true-class rows; 0\u2013100%",
+  "counts": "repeated query appearances",
+  "matrices": [
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\CE_shrinkage\\A_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\CE_shrinkage\\B_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\CE_shrinkage\\C_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\CE_shrinkage\\D_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\CE_shrinkage\\E_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\CE_shrinkage\\F_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\CE_shrinkage\\A_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\CE_shrinkage\\B_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\CE_shrinkage\\C_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\CE_shrinkage\\D_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\CE_shrinkage\\E_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\CE_shrinkage\\F_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\EP_shrinkage\\A_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\EP_shrinkage\\B_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\EP_shrinkage\\C_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\EP_shrinkage\\D_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\EP_shrinkage\\E_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\EP_shrinkage\\F_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\EP_shrinkage\\A_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\EP_shrinkage\\B_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\EP_shrinkage\\C_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\EP_shrinkage\\D_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\EP_shrinkage\\E_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\EP_shrinkage\\F_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\PCA128_shrinkage\\A_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\PCA128_shrinkage\\B_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\PCA128_shrinkage\\C_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\PCA128_shrinkage\\D_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\PCA128_shrinkage\\E_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\PCA128_shrinkage\\F_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\PCA128_shrinkage\\A_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\PCA128_shrinkage\\B_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\PCA128_shrinkage\\C_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\PCA128_shrinkage\\D_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\PCA128_shrinkage\\E_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\PCA128_shrinkage\\F_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\raw_svm\\A_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\raw_svm\\B_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\raw_svm\\C_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\raw_svm\\D_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\raw_svm\\E_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\5shot\\raw_svm\\F_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\raw_svm\\A_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\raw_svm\\B_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\raw_svm\\C_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\raw_svm\\D_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\raw_svm\\E_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_hdpe_ldpe",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_hdpe_ldpe\\10shot\\raw_svm\\F_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\CE_shrinkage\\A_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\CE_shrinkage\\B_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\CE_shrinkage\\C_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\CE_shrinkage\\D_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\CE_shrinkage\\E_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\CE_shrinkage\\F_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\CE_shrinkage\\A_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\CE_shrinkage\\B_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\CE_shrinkage\\C_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\CE_shrinkage\\D_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\CE_shrinkage\\E_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\CE_shrinkage\\F_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\EP_shrinkage\\A_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\EP_shrinkage\\B_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\EP_shrinkage\\C_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\EP_shrinkage\\D_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\EP_shrinkage\\E_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\EP_shrinkage\\F_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\EP_shrinkage\\A_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\EP_shrinkage\\B_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\EP_shrinkage\\C_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\EP_shrinkage\\D_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\EP_shrinkage\\E_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\EP_shrinkage\\F_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\PCA128_shrinkage\\A_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\PCA128_shrinkage\\B_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\PCA128_shrinkage\\C_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\PCA128_shrinkage\\D_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\PCA128_shrinkage\\E_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\PCA128_shrinkage\\F_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\PCA128_shrinkage\\A_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\PCA128_shrinkage\\B_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\PCA128_shrinkage\\C_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\PCA128_shrinkage\\D_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\PCA128_shrinkage\\E_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\PCA128_shrinkage\\F_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\raw_svm\\A_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\raw_svm\\B_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\raw_svm\\C_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\raw_svm\\D_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\raw_svm\\E_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\5shot\\raw_svm\\F_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\raw_svm\\A_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\raw_svm\\B_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\raw_svm\\C_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\raw_svm\\D_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\raw_svm\\E_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pp_ps",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pp_ps\\10shot\\raw_svm\\F_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\CE_shrinkage\\A_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\CE_shrinkage\\B_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\CE_shrinkage\\C_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\CE_shrinkage\\D_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\CE_shrinkage\\E_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\CE_shrinkage\\F_CE_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\CE_shrinkage\\A_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\CE_shrinkage\\B_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\CE_shrinkage\\C_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\CE_shrinkage\\D_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\CE_shrinkage\\E_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "CE_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\CE_shrinkage\\F_CE_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\EP_shrinkage\\A_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\EP_shrinkage\\B_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\EP_shrinkage\\C_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\EP_shrinkage\\D_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\EP_shrinkage\\E_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\EP_shrinkage\\F_EP_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\EP_shrinkage\\A_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\EP_shrinkage\\B_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\EP_shrinkage\\C_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\EP_shrinkage\\D_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\EP_shrinkage\\E_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "EP_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\EP_shrinkage\\F_EP_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\PCA128_shrinkage\\A_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\PCA128_shrinkage\\B_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\PCA128_shrinkage\\C_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\PCA128_shrinkage\\D_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\PCA128_shrinkage\\E_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\PCA128_shrinkage\\F_PCA128_shrinkage_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\PCA128_shrinkage\\A_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\PCA128_shrinkage\\B_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\PCA128_shrinkage\\C_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\PCA128_shrinkage\\D_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\PCA128_shrinkage\\E_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "PCA128_shrinkage",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\PCA128_shrinkage\\F_PCA128_shrinkage_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\raw_svm\\A_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\raw_svm\\B_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\raw_svm\\C_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\raw_svm\\D_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\raw_svm\\E_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 5,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\5shot\\raw_svm\\F_raw_svm_5shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "A",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\raw_svm\\A_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "B",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\raw_svm\\B_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "C",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\raw_svm\\C_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "D",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\raw_svm\\D_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "E",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\raw_svm\\E_raw_svm_10shot"
+    },
+    {
+      "task": "holdout_pet_pvc",
+      "method": "raw_svm",
+      "shot": 10,
+      "setting": "F",
+      "classes": [
+        "HDPE",
+        "LDPE",
+        "PET",
+        "PP",
+        "PS",
+        "PVC"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "repeats": 200,
+      "stem": "holdout_pet_pvc\\10shot\\raw_svm\\F_raw_svm_10shot"
+    }
+  ]
+}

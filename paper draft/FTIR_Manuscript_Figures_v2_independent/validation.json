@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "figures": 84,
+  "main": 12,
+  "supplementary": 6,
+  "confusion_pages": 66,
+  "exports": 252,
+  "all_exports_present": true,
+  "primary_aggregation_matches_audited_V2": true,
+  "task_confusion_row_occurrences": 9000,
+  "old_pack_and_results_unchanged": true,
+  "new_training_runs": 0
+}
